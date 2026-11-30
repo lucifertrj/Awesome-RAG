@@ -82,3 +82,4 @@
 - [Evaluate RAG using Open Source LLM](https://github.com/lucifertrj/Awesome-RAG/tree/main/evaluate_open_source)
 - [Health Assistant Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/HealthBot)
 - [Research Paper Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/ResearchPaperBot)
+- [RAG Project Starter: chat with a PDF in one Python file](https://github.com/engrhaseebsagheer/rag-project-starter)
