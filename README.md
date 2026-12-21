@@ -63,6 +63,7 @@
 - [REALM](https://huggingface.co/docs/transformers/model_doc/realm)
 - [Verba](https://github.com/weaviate/Verba)
 - [Neurolink](https://github.com/juspay/neurolink)
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source self-hosted context plane and multi-connector RAG knowledge base built on ClickHouse for coding agents and teams.
 
 ## Blogs
 
