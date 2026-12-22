@@ -82,4 +82,5 @@
 
 - [Evaluate RAG using Open Source LLM](https://github.com/lucifertrj/Awesome-RAG/tree/main/evaluate_open_source)
 - [Health Assistant Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/HealthBot)
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Grounded 15-language medical RAG knowledge base & open corpus (`CC-BY-4.0`) exposing `/api/search.json`, `/api/graph.json`, `/ask`, 60 clinical calculators, 52 health quizzes, 134,700+ Vietnam medical & 5,900+ BHYT facilities, and a zero-auth Remote MCP (`https://healthvietnam.com/mcp`).
 - [Research Paper Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/ResearchPaperBot)
