@@ -65,6 +65,7 @@
 - [Neurolink](https://github.com/juspay/neurolink)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source self-hosted context plane and multi-connector RAG knowledge base built on ClickHouse for coding agents and teams.
 - [Firecrawl](https://github.com/firecrawl/firecrawl) - Open-source Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor returning clean Markdown or structured data for RAG pipelines, plus research data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/research).
+- [Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp) - Zero-dependency MIT local MCP server (`audit_pdf_bytes_locally`) and Agent Skill for auditing PDF redaction leaks and hidden metadata offline before ingesting documents into RAG pipelines.
 
 ## Blogs
 
