@@ -85,3 +85,4 @@
 - [Evaluate RAG using Open Source LLM](https://github.com/lucifertrj/Awesome-RAG/tree/main/evaluate_open_source)
 - [Health Assistant Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/HealthBot)
 - [Research Paper Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/ResearchPaperBot)
+- [THE EYE](https://app.anagumai.com) - Citation-verified PDF RAG research workspace with clickable page-level citation receipts, evidence matrices, and Crossref/OpenAlex DOI verification.
