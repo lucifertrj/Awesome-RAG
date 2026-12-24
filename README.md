@@ -85,3 +85,4 @@
 - [Evaluate RAG using Open Source LLM](https://github.com/lucifertrj/Awesome-RAG/tree/main/evaluate_open_source)
 - [Health Assistant Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/HealthBot)
 - [Research Paper Bot](https://github.com/lucifertrj/Awesome-RAG/tree/main/apps/ResearchPaperBot)
+- [Checking document grounding with Cohere and NeoMundi](https://github.com/neomundi-io/neomundi-use-cases/blob/main/evidence/cohere-document-grounding/README.md) - Compare eight synthetic support replies with their source policies, including a correct citation paired with the wrong refund amount.
