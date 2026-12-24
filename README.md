@@ -64,6 +64,7 @@
 - [Verba](https://github.com/weaviate/Verba)
 - [Neurolink](https://github.com/juspay/neurolink)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source self-hosted context plane and multi-connector RAG knowledge base built on ClickHouse for coding agents and teams.
+- [Mirabase](https://github.com/mirabase/mirabase) - Open-source, self-hosted context server that retrieves from versioned files and long-term memory and returns one cited context pack per task within a token budget.
 
 ## Blogs
 
