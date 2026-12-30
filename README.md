@@ -74,6 +74,7 @@
 - [RAG and Advanced articles - AI Planet Medium](https://medium.aiplanet.com/)
 - [A Comprehensive Guide to Implement HuggingFace Models Using Langchain](https://www.analyticsvidhya.com/blog/2023/12/implement-huggingface-models-using-langchain/)
 - [Multimodal Using Gemini and LlamaIndex](https://medium.com/@jaintarun7/multimodal-using-gemini-and-llamaindex-f622a190cc32)
+- [LLM Web Scraping Cost Benchmark: Built-In JSON (+4–5x) vs Clean Markdown + External Flash LLM (WebDataEval)](https://webdataeval.com/benchmarks/llm-json-extraction-vs-markdown-cost-2026/)
 
 ## Live Sessions
 
