@@ -65,6 +65,7 @@
 - [Neurolink](https://github.com/juspay/neurolink)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) 
 - [Firecrawl](https://github.com/firecrawl/firecrawl) 
+- [Veselo AI](https://github.com/KOLAYDER69/veselo-ai) - Unified OpenAI-compatible AI API gateway for LLM generation, embeddings, and multimodal RAG workflows, with a remote MCP server (`https://veselo.ai/mcp`), npm CLI (`npx veselo-ai`), and Go, Rust, PHP, and TypeScript SDKs.
 
 ## Blogs
 
