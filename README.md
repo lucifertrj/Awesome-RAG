@@ -52,6 +52,7 @@
 ## Libraries
 - [VeritasGraph](https://github.com/bibinprathap/VeritasGraph)
 - [BeyondLLM](https://github.com/aiplanethub/beyondllm)
+- [Keenable](https://github.com/keenableai/keenable-sdk)
 - [LangChain](https://pypi.org/project/langchain/)
 - [LlamaIndex](https://pypi.org/project/llama-index/)
 - [BeyondLLM](http://github.com/aiplanethub/beyondllm)
