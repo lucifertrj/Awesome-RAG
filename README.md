@@ -52,7 +52,7 @@
 ## Libraries
 - [VeritasGraph](https://github.com/bibinprathap/VeritasGraph)
 - [BeyondLLM](https://github.com/aiplanethub/beyondllm)
-- [Keenable](https://github.com/keenableai/keenable-sdk) - Official Python, TypeScript, Go and Rust SDKs for the Keenable web search API, which gives RAG pipelines ranked web results and pages as clean Markdown.
+- [Keenable](https://github.com/keenableai/keenable-sdk)
 - [LangChain](https://pypi.org/project/langchain/)
 - [LlamaIndex](https://pypi.org/project/llama-index/)
 - [BeyondLLM](http://github.com/aiplanethub/beyondllm)
