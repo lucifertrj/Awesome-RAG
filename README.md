@@ -65,6 +65,7 @@
 - [Neurolink](https://github.com/juspay/neurolink)
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) 
 - [Firecrawl](https://github.com/firecrawl/firecrawl) 
+- [TinyFish](https://github.com/tinyfish-io/tinyfish-web-agent-integrations)
 
 ## Blogs
 
